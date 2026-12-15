@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Полина & Андрей | 13.08.2027</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f7f4ef;
+    color: #514d48;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(
+        135deg,
+        #f7f4ef,
+        #e9e2d8,
+        #f5f0e9
+    );
+}
+
+.top {
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    font-weight: normal;
+    line-height: 1.2;
+    animation: appear 2s ease;
+}
+
+.amp {
+    font-style: italic;
+    color: #ad9680;
+}
+
+.subtitle {
+    margin-top: 30px;
+    font-size: 16px;
+    letter-spacing: 4px;
+}
+
+.date {
+    margin-top: 45px;
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+
+.line {
+    width: 70px;
+    height: 1px;
+    background: #ad9680;
+    margin: 30px auto;
+}
+
+.invitation {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+.footer {
+    margin-top: 70px;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <div class="top">Приглашение на свадьбу</div>
+
+    <h1>
+        Полина
+
+        <span class="amp">&</span>
+
+        Андрей
+    </h1>
+
+    <div class="subtitle">БУДЕМ СЧАСТЛИВЫ ВИДЕТЬ ВАС</div>
+
+    <div class="date">13 · 08 · 2027</div>
+
+    <div class="line"></div>
+
+    <div class="invitation">
+        Один особенный день.
+
+        Две любящие души.
+
+        И самые дорогие люди рядом.
+
+        Приглашаем вас разделить с нами
+        радость нашего свадебного дня.
+    </div>
+
+    <div class="footer">
+        13 АВГУСТА 2027
+    </div>
+
+</section>
+
+</body>
+</html>
