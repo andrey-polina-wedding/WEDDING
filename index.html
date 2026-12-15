@@ -1,97 +1,53 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Полина & Андрей | 13.08.2027</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+line-height: 2;
 }
 
-body {
-    font-family: Georgia, serif;
-    background: #f7f4ef;
-    color: #514d48;
-}
-
-.hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 30px 20px;
-    background: linear-gradient(
-        135deg,
-        #f7f4ef,
-        #e9e2d8,
-        #f5f0e9
-    );
-}
-
-.top {
-    font-size: 13px;
-    letter-spacing: 5px;
-    text-transform: uppercase;
-    margin-bottom: 45px;
-}
-
-h1 {
-    font-size: clamp(45px, 9vw, 85px);
-    font-weight: normal;
-    line-height: 1.2;
-    animation: appear 2s ease;
-}
-
-.amp {
-    font-style: italic;
-    color: #ad9680;
-}
-
-.subtitle {
-    margin-top: 30px;
-    font-size: 16px;
-    letter-spacing: 4px;
-}
-
-.date {
-    margin-top: 45px;
-    font-size: 22px;
-    letter-spacing: 5px;
-}
-
-.line {
-    width: 70px;
-    height: 1px;
-    background: #ad9680;
-    margin: 30px auto;
-}
-
-.invitation {
-    font-size: 16px;
-    line-height: 1.8;
-    max-width: 400px;
-}
-
-.footer {
-    margin-top: 70px;
-    font-size: 12px;
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: #81705f;
+    color: white;
+    border: none;
     letter-spacing: 3px;
+    font-size: 10px;
+    cursor: pointer;
 }
 
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
+footer {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 45px;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+max-width:600px {
+    section {
+        padding: 75px 22px;
     }
-    to {
-        opacity: 1;
-        transform: translateY(0);
+
+    .photo {
+        height: 350px;
+    }
+
+    .countdown {
+        gap: 18px;
+    }
+
+    .countdown strong {
+        font-size: 32px;
     }
 }
 </style>
@@ -99,38 +55,121 @@ h1 {
 
 <body>
 
-<section class="hero">
+<header class="hero">
+    <p class="hero-small">Приглашение на свадьбу</p>
+    <h1>Полина & Андрей</h1>
+    <div class="hero-line"></div>
+    <p class="hero-date">13 · 08 · 2027</p>
+    <a href="#welcome" class="hero-button">НАШ ДЕНЬ</a>
+</header>
 
-    <div class="top">Приглашение на свадьбу</div>
+<section id="welcome" class="reveal">
+    <p class="section-label">Дорогие родные и близкие</p>
+    <h2>Мы женимся!</h2>
+    <p class="text">
+        В нашей жизни состоится очень важное событие,
+        и мы хотим разделить этот счастливый день
+        с самыми дорогими людьми.
+        
 
-    <h1>
-        Полина
+        Будем счастливы видеть вас на нашей свадьбе!
+    </p>
+    <img class="photo"
+    src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200"
+    alt="Свадебная фотография">
+</section>
 
-        <span class="amp">&</span>
+<section class="date reveal">
+    <p class="section-label">Запомните эту дату</p>
+    <h2>Август 2027</h2>
+    <div class="date-number">13</div>
+    <p class="text">Пятница · День рождения нашей семьи</p>
 
-        Андрей
-    </h1>
+    <div class="countdown">
+        <div><strong id="days">00</strong><span>ДНЕЙ</span></div>
+        <div><strong id="hours">00</strong><span>ЧАСОВ</span></div>
+        <div><strong id="minutes">00</strong><span>МИНУТ</span></div>
+        <div><strong id="seconds">00</strong><span>СЕКУНД</span></div>
+    </div>
+</section>
 
-    <div class="subtitle">БУДЕМ СЧАСТЛИВЫ ВИДЕТЬ ВАС</div>
+<section class="reveal">
+    <p class="section-label">Wedding day</p>
+    <h2>Программа дня</h2>
 
-    <div class="date">13 · 08 · 2027</div>
+    <div class="schedule">
+        <div class="schedule-item">
+            <strong>15:00</strong>
+            <p>Сбор гостей</p>
+        </div>
+        <div class="schedule-item">
+            <strong>16:00</strong>
+            <p>Выездная церемония</p>
+        </div>
+        <div class="schedule-item">
+            <strong>17:00</strong>
+            <p>Свадебный банкет</p>
+        </div>
+        <div class="schedule-item">
+            <strong>23:00</strong>
+            <p>Завершение вечера</p>
+        </div>
+    </div>
+</section>
 
-    <div class="line"></div>
+<section class="location reveal">
+    <p class="section-label">Where</p>
+    <h2>Место встречи</h2>
+    <p class="text">
+        Мы будем ждать вас в загородном
+        комплексе «Парк-отель Спасское».
+        
 
-    <div class="invitation">
-        Один особенный день.
+        13 августа 2027 года.
+    </p>
 
-        Две любящие души.
+    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200"
+    alt="Свадебный банкет">
 
-        И самые дорогие люди рядом.
+    <a class="button" href="https://yandex.ru/maps/" target="_blank">
+        ОТКРЫТЬ КАРТУ
+    </a>
+</section>
 
-        Приглашаем вас разделить с нами
-        радость нашего свадебного дня.
+<section class="reveal">
+    <p class="section-label">Dress code</p>
+    <h2>Дресс-код</h2>
+    <p class="text">
+        Нам будет особенно приятно,
+        если вы поддержите цветовую палитру
+        нашего праздника.
+    </p>
+
+    <div class="colors">
+        <div class="color" style="background:#e8d9c8"></div>
+        <div class="color" style="background:#c9b49c"></div>
+        <div class="color" style="background:#a58b73"></div>
+        <div class="color" style="background:#777064"></div>
+        <div class="color" style="background:#51483f"></div>
+    </div>
+</section>
+
+<section class="wishes reveal">
+    <p class="section-label">A few words</p>
+    <h2>Наши пожелания</h2>
+
+    <div class="wish">
+        Главное для нас — ваше присутствие
+        и радость в этот особенный день.
     </div>
 
-    <div class="footer">
-        13 АВГУСТА 2027
+    <div class="wish">
+        Если захотите сделать нам подарок,
+        будем рады вашему вкладу в нашу
+        будущую семейную жизнь.
     </div>
+
+    <div class="wish"
 
 </section>
 
